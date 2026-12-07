@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<title>HTML 5 Boilerplate</title>
+	<link rel="stylesheet" href="style.css"> </head>
+
+<body>
+    <div class="page">
+        <div class="content">
+            <header>
+                <h1>Holden Louie</h1>
+                <ul>
+                    <li><a href="#about-me">About Me</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </header>
+            <main>
+                <div>
+                    <h2 id="about-me">About Me</h2>
+                    <p>Hi, I am Holden Louie and I like to program in Java.</p>
+                <div>
+                <div>
+                    <h2>Interests</h2>
+                    <p>I like doing a lot of things. Currently, I like to:</p>
+                    <ul>
+                        <li>Program</li>
+                        <li>Study Astronomy</li>
+                        <li>Read</li>
+                        <li>Play Games</li>
+                        <li>Grind TF2</li>
+                    </ul>
+                </div>
+                <div>
+                <img src="Encouragment.jpg">
+            </main>
+        </div>
+    </div>
+	<script src="index.js"></script>
+</body>
+
+</html>
